@@ -1,0 +1,617 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{8D087CE0-5A1C-4F9E-A3B8-DFD39FA8A19B}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>InventaPro</RootNamespace>
+    <AssemblyName>InventaPro</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- يسمح بـ dotnet restore/build على لينكس/ماك بدون تثبيت .NET Framework على الجهاز -->
+    <RestoreProjectStyle>PackageReference</RestoreProjectStyle>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>x64</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Helpers\FormLayoutFixer.cs" />
+    <Compile Include="Helpers\FormLayoutDiagnostic.cs" />
+    <Compile Include="Helpers\DataQualityChecker.cs" />
+    <Compile Include="Helpers\AccountingPeriodGuard.cs" />
+    <Compile Include="Helpers\DataCleanupScriptGenerator.cs" />
+    <Compile Include="Forms\InventaProBaseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InventaProBaseForm.Designer.cs">
+      <DependentUpon>InventaProBaseForm.cs</DependentUpon>
+    </Compile>
+    <Reference Include="FirebirdSql.Data.FirebirdClient, Version=9.1.1.0, Culture=neutral, PublicKeyToken=3750abcc3150b00c, processorArchitecture=MSIL">
+      <HintPath>..\packages\FirebirdSql.Data.FirebirdClient.9.1.1\lib\netstandard2.0\FirebirdSql.Data.FirebirdClient.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SQLite, Version=1.0.118.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Data.SQLite.Core.1.0.118.0\lib\net46\System.Data.SQLite.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Threading.Tasks.Extensions.4.5.4\lib\net461\System.Threading.Tasks.Extensions.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Transactions" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BLL\DashboardBLL.cs" />
+    <Compile Include="BLL\ProductBLL.cs" />
+    <Compile Include="BLL\PurchaseBLL.cs" />
+    <Compile Include="BLL\SaleBLL.cs" />
+    <Compile Include="BLL\SessionManager.cs" />
+    <Compile Include="BLL\CacheManager.cs" />
+    <Compile Include="BLL\MarketDiscountBLL.cs" />
+    <Compile Include="BLL\UserBLL.cs" />
+    <Compile Include="Core\Interfaces\IRepository.cs" />
+    <Compile Include="Core\Interfaces\IProductRepository.cs" />
+    <Compile Include="Core\Interfaces\IUnitOfWork.cs" />
+    <Compile Include="Core\Repositories\BaseRepository.cs" />
+    <Compile Include="Core\Repositories\ProductRepository.cs" />
+    <Compile Include="Core\Repositories\SaleRepository.cs" />
+    <Compile Include="Core\Repositories\PurchaseRepository.cs" />
+    <Compile Include="Core\UnitOfWork\UnitOfWork.cs" />
+    <Compile Include="Core\DependencyInjection\ServiceContainer.cs" />
+    <Compile Include="Core\Exceptions\ValidationException.cs" />
+    <Compile Include="Core\Exceptions\BusinessException.cs" />
+    <Compile Include="Core\Exceptions\DataException.cs" />
+    <Compile Include="Core\ErrorHandling\ErrorHandler.cs" />
+    <Compile Include="Core\Logging\Logger.cs" />
+    <Compile Include="DAL\DatabaseConnection.cs" />
+    <Compile Include="DAL\FirebirdConnection.cs" />
+    <Compile Include="DAL\DashboardDAL.cs" />
+    <Compile Include="DAL\PaymentDAL.cs" />
+    <Compile Include="DAL\ProductDAL.cs" />
+    <Compile Include="DAL\PurchaseDAL.cs" />
+    <Compile Include="DAL\SaleDAL.cs" />
+    <Compile Include="DAL\UserDAL.cs" />
+    <Compile Include="DAL\SupplierDAL.cs" />
+    <Compile Include="DAL\IAccountingDAL.cs" />
+    <Compile Include="DAL\ISaleDAL.cs" />
+    <Compile Include="DAL\IPurchaseDAL.cs" />
+    <Compile Include="DAL\IProductDAL.cs" />
+    <Compile Include="DAL\AccountingDAL.cs" />
+    <Compile Include="DAL\InventoryFIFODAL.cs" />
+    <Compile Include="DAL\BatchCostAdjustmentDAL.cs" />
+    <Compile Include="DAL\MarketDiscountDAL.cs" />
+    <Compile Include="DAL\AccountingPeriodDAL.cs" />
+    <Compile Include="DAL\BalanceDAL.cs" />
+    <Compile Include="DAL\PaymentTermsDAL.cs" />
+    <Compile Include="BLL\IInventoryGuard.cs" />
+    <Compile Include="BLL\InventoryGuard.cs" />
+    <Compile Include="BLL\AccountingBLL.cs" />
+    <Compile Include="BLL\BatchCostAdjustmentBLL.cs" />
+    <Compile Include="BLL\SupplierBalanceBLL.cs" />
+    <Compile Include="Forms\DiagnosticForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DiagnosticForm.Designer.cs">
+      <DependentUpon>DiagnosticForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Helpers\AsyncDataLoader.cs" />
+    <Compile Include="Helpers\MemoryManager.cs" />
+    <Compile Include="Helpers\KeyboardShortcutManager.cs" />
+    <Compile Include="Helpers\AutoCompleteHelper.cs" />
+    <Compile Include="Helpers\UIHelper.cs" />
+    <Compile Include="Helpers\ExcelExporter.cs" />
+    <Compile Include="Helpers\HTMLExporter.cs" />
+    <Compile Include="Helpers\ReportHelper.cs" />
+    <Compile Include="Helpers\InvoicePrinter.cs" />
+    <Compile Include="Helpers\VoucherPrinter.cs" />
+    <Compile Include="Helpers\PaginationHelper.cs" />
+    <Compile Include="Helpers\AuditLogHelper.cs" />
+    <Compile Include="Helpers\BackupManager.cs" />
+    <Compile Include="Helpers\AppPaths.cs" />
+    <Compile Include="Helpers\MachineIdHelper.cs" />
+    <Compile Include="Helpers\LicenseManager.cs" />
+    <Compile Include="Helpers\DbRetryHelper.cs" />
+    <Compile Include="Helpers\SystemLogger.cs" />
+    <Compile Include="Helpers\TransactionCoordinator.cs" />
+    <Compile Include="Helpers\SmartAlerts.cs" />
+    <Compile Include="Helpers\PDFExporter.cs" />
+    <Compile Include="Helpers\ThemeManager.cs" />
+    <Compile Include="Helpers\RTLHelper.cs" />
+    <Compile Include="Helpers\AccountingFormatHelper.cs" />
+    <Compile Include="Helpers\FormDesignSpec.cs" />
+    <Compile Include="Helpers\DpiHelper.cs" />
+    <Compile Include="Helpers\FormSmartHelper.cs" />
+    <Compile Include="Helpers\FormUXHelper.cs" />
+    <Compile Include="Helpers\ProductUnitItem.cs" />
+    <Compile Include="Helpers\UnitConverter.cs" />
+    <Compile Include="Helpers\DatabaseUpdater.cs" />
+    <Compile Include="Helpers\InventoryAnalytics.cs" />
+    <Compile Include="Helpers\BarcodeScanner.cs" />
+    <Compile Include="Helpers\FormStyleDisabler.cs" />
+    <Compile Include="Helpers\GridHelper.cs" />
+    <Compile Include="DAL\BatchDAL.cs" />
+    <Compile Include="DAL\LocationDAL.cs" />
+    <Compile Include="Forms\AddCategoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddCategoryForm.Designer.cs">
+      <DependentUpon>AddCategoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AddCustomerForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddCustomerForm.Designer.cs">
+      <DependentUpon>AddCustomerForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AddSupplierForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AddSupplierForm.Designer.cs">
+      <DependentUpon>AddSupplierForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductDetailsForm.Designer.cs">
+      <DependentUpon>ProductDetailsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LicenseForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LicenseForm.Designer.cs">
+      <DependentUpon>LicenseForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProductsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProductsForm.Designer.cs">
+      <DependentUpon>ProductsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SimpleProductForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SimpleProductForm.Designer.cs">
+      <DependentUpon>SimpleProductForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PurchasesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PurchasesForm.Designer.cs">
+      <DependentUpon>PurchasesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ReportsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ReportsForm.Designer.cs">
+      <DependentUpon>ReportsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DiscountedBatchesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DiscountedBatchesForm.Designer.cs">
+      <DependentUpon>DiscountedBatchesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SupplierRebateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SupplierRebateForm.Designer.cs">
+      <DependentUpon>SupplierRebateForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SystemLogsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SystemLogsForm.Designer.cs">
+      <DependentUpon>SystemLogsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PricingHistoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PricingHistoryForm.Designer.cs">
+      <DependentUpon>PricingHistoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\FirstRunAdminForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\FirstRunAdminForm.Designer.cs">
+      <DependentUpon>FirstRunAdminForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\DrawingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\DrawingsForm.Designer.cs">
+      <DependentUpon>DrawingsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MarketDiscountForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MarketDiscountForm.Designer.cs">
+      <DependentUpon>MarketDiscountForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesForm.Designer.cs">
+      <DependentUpon>SalesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SettingsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SettingsForm.Designer.cs">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InventoryForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InventoryForm.Designer.cs">
+      <DependentUpon>InventoryForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\CustomerPaymentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\CustomerPaymentForm.Designer.cs">
+      <DependentUpon>CustomerPaymentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UsersManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UsersManagementForm.Designer.cs">
+      <DependentUpon>UsersManagementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SaleReturnsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SaleReturnsForm.Designer.cs">
+      <DependentUpon>SaleReturnsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PurchaseReturnsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PurchaseReturnsForm.Designer.cs">
+      <DependentUpon>PurchaseReturnsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BackupForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BackupForm.Designer.cs">
+      <DependentUpon>BackupForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InvoiceSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InvoiceSearchForm.Designer.cs">
+      <DependentUpon>InvoiceSearchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InvoiceDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InvoiceDetailsForm.Designer.cs">
+      <DependentUpon>InvoiceDetailsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IndependentDetailsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IndependentDetailsForm.Designer.cs">
+      <DependentUpon>IndependentDetailsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AlertsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AlertsForm.Designer.cs">
+      <DependentUpon>AlertsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ProfitReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ProfitReportForm.Designer.cs">
+      <DependentUpon>ProfitReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AnalyticsDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AnalyticsDashboardForm.Designer.cs">
+      <DependentUpon>AnalyticsDashboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\InventoryAnalyticsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\InventoryAnalyticsForm.Designer.cs">
+      <DependentUpon>InventoryAnalyticsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BatchManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BatchManagementForm.Designer.cs">
+      <DependentUpon>BatchManagementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\UnifiedActionsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UnifiedActionsForm.Designer.cs">
+      <DependentUpon>UnifiedActionsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ReceiptVoucherSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ReceiptVoucherSearchForm.Designer.cs">
+      <DependentUpon>ReceiptVoucherSearchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SalesInvoiceSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SalesInvoiceSearchForm.Designer.cs">
+      <DependentUpon>SalesInvoiceSearchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\PurchaseInvoiceSearchForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\PurchaseInvoiceSearchForm.Designer.cs">
+      <DependentUpon>PurchaseInvoiceSearchForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BarcodesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BarcodesForm.Designer.cs">
+      <DependentUpon>BarcodesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BatchCostAdjustmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BatchCostAdjustmentForm.Designer.cs">
+      <DependentUpon>BatchCostAdjustmentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AccountingTransactionsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AccountingTransactionsForm.Designer.cs">
+      <DependentUpon>AccountingTransactionsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\AccountingPeriodsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AccountingPeriodsForm.Designer.cs">
+      <DependentUpon>AccountingPeriodsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\TrialBalanceForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\TrialBalanceForm.Designer.cs">
+      <DependentUpon>TrialBalanceForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\IncomeStatementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\IncomeStatementForm.Designer.cs">
+      <DependentUpon>IncomeStatementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\BalanceSheetForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\BalanceSheetForm.Designer.cs">
+      <DependentUpon>BalanceSheetForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\SupplierPaymentVouchersForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\SupplierPaymentVouchersForm.Designer.cs">
+      <DependentUpon>SupplierPaymentVouchersForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MainDashboardForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainDashboardForm.Designer.cs">
+      <DependentUpon>MainDashboardForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Models\ProductBatch.cs" />
+    <Compile Include="Models\StorageLocation.cs" />
+    <Compile Include="Models\DashboardStats.cs" />
+    <Compile Include="Models\InventoryCount.cs" />
+    <Compile Include="Models\Payment.cs" />
+    <Compile Include="Models\PaymentVoucher.cs" />
+    <Compile Include="Models\PaymentVoucherDetail.cs" />
+    <Compile Include="Models\Product.cs" />
+    <Compile Include="Models\ProductEditData.cs" />
+    <Compile Include="Models\ProductUnit.cs" />
+    <Compile Include="Models\ProductDetails.cs" />
+    <Compile Include="Models\Purchase.cs" />
+    <Compile Include="Models\SimplePurchase.cs" />
+    <Compile Include="Models\PurchaseReturn.cs" />
+    <Compile Include="Models\Sale.cs" />
+    <Compile Include="Models\SimpleSale.cs" />
+    <Compile Include="Models\SaleReturn.cs" />
+    <Compile Include="Models\AccountingPeriod.cs" />
+    <Compile Include="Models\BatchCostAdjustment.cs" />
+    <Compile Include="Models\MarketDiscount.cs" />
+    <Compile Include="Models\User.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Forms\AccountingPeriodsForm.resx">
+      <DependentUpon>AccountingPeriodsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddCategoryForm.resx">
+      <DependentUpon>AddCategoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddCustomerForm.resx">
+      <DependentUpon>AddCustomerForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AddSupplierForm.resx">
+      <DependentUpon>AddSupplierForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BatchCostAdjustmentForm.resx">
+      <DependentUpon>BatchCostAdjustmentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\CustomerPaymentForm.resx">
+      <DependentUpon>CustomerPaymentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\DiagnosticForm.resx">
+      <DependentUpon>DiagnosticForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\FirstRunAdminForm.resx">
+      <DependentUpon>FirstRunAdminForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\IndependentDetailsForm.resx">
+      <DependentUpon>IndependentDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\InvoiceDetailsForm.resx">
+      <DependentUpon>InvoiceDetailsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\InvoiceSearchForm.resx">
+      <DependentUpon>InvoiceSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LicenseForm.resx">
+      <DependentUpon>LicenseForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MarketDiscountForm.resx">
+      <DependentUpon>MarketDiscountForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PricingHistoryForm.resx">
+      <DependentUpon>PricingHistoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProductsForm.resx">
+      <DependentUpon>ProductsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PurchaseInvoiceSearchForm.resx">
+      <DependentUpon>PurchaseInvoiceSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ReceiptVoucherSearchForm.resx">
+      <DependentUpon>ReceiptVoucherSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesInvoiceSearchForm.resx">
+      <DependentUpon>SalesInvoiceSearchForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SimpleProductForm.resx">
+      <DependentUpon>SimpleProductForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PurchasesForm.resx">
+      <DependentUpon>PurchasesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ReportsForm.resx">
+      <DependentUpon>ReportsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SalesForm.resx">
+      <DependentUpon>SalesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SettingsForm.resx">
+      <DependentUpon>SettingsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\InventoryForm.resx">
+      <DependentUpon>InventoryForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SupplierPaymentVouchersForm.resx">
+      <DependentUpon>SupplierPaymentVouchersForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\TrialBalanceForm.resx">
+      <DependentUpon>TrialBalanceForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UnifiedActionsForm.resx">
+      <DependentUpon>UnifiedActionsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\UsersManagementForm.resx">
+      <DependentUpon>UsersManagementForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\SaleReturnsForm.resx">
+      <DependentUpon>SaleReturnsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\PurchaseReturnsForm.resx">
+      <DependentUpon>PurchaseReturnsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\BackupForm.resx">
+      <DependentUpon>BackupForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AlertsForm.resx">
+      <DependentUpon>AlertsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\ProfitReportForm.resx">
+      <DependentUpon>ProfitReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\AnalyticsDashboardForm.resx">
+      <DependentUpon>AnalyticsDashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MainDashboardForm.resx">
+      <DependentUpon>MainDashboardForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Database\FirebirdDatabaseSchema.sql">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies.net472" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="icon.ico" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\System.Data.SQLite.Core.1.0.118.0\build\net46\System.Data.SQLite.Core.targets" Condition="Exists('..\packages\System.Data.SQLite.Core.1.0.118.0\build\net46\System.Data.SQLite.Core.targets')" />
+</Project>

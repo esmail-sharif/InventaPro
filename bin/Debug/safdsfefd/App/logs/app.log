@@ -1,0 +1,12 @@
+[1447-10-12 15:46:41] INFO: جلب تفاصيل المنتج: 1
+[1447-10-12 15:46:41] ERROR: فشل جلب تفاصيل المنتج
+Exception: Exception
+Message: خطأ في جلب تفاصيل المنتج: Dynamic SQL Error
+SQL error code = -104
+Invalid expression in the select list (not contained in either an aggregate function or the GROUP BY clause)
+StackTrace:    عند InventaPro.DAL.ProductDAL.GetProductDetails(Int32 productId)
+   عند InventaPro.BLL.ProductBLL.GetProductDetails(Int32 productId)
+Inner Exception: Dynamic SQL Error
+SQL error code = -104
+Invalid expression in the select list (not contained in either an aggregate function or the GROUP BY clause)
+--------------------------------------------------------------------------------

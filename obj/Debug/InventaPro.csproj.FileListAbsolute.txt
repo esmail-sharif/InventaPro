@@ -1,0 +1,634 @@
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.AccountsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.PaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.PaymentInvoiceForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.ProductUnitsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.TestingForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\123\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.PaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.PaymentInvoiceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.PaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.PaymentInvoiceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\123456\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.PaymentInvoiceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\6666\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\11111111111111\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\555\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\3\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\ارباح ولوحة\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\112\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\‏‏112 - نسخة (18)\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.LicenseForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AddCategoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AddCustomerForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.AddSupplierForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.InvoiceDetailsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\13364568\InventaPro\obj\Debug\InventaPro.Forms.PricingHistoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AddCategoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AddCustomerForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AddSupplierForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.IndependentDetailsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.InvoiceDetailsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.LicenseForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.PricingHistoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.StockTransferForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.InventoryAuditForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.Forms.FirstRunAdminForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\15555555555555555555555555555\InventaPro\obj\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\Database\FirebirdDatabaseSchema.sql
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\InventaPro.exe.config
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\InventaPro.pdb
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\FirebirdSql.Data.FirebirdClient.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Data.SQLite.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Data.SQLite.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.csproj.AssemblyReference.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AccountingPeriodsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AddCategoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AddCustomerForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AddSupplierForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.BatchCostAdjustmentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.CustomerPaymentForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.DiagnosticForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.FirstRunAdminForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.IndependentDetailsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.InvoiceDetailsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.InvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.LicenseForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.LoginForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.MarketDiscountForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.PricingHistoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.ProductsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.PurchaseInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.ReceiptVoucherSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SalesInvoiceSearchForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SimpleProductForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.PurchasesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.ReportsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SalesForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SettingsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.InventoryForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SupplierPaymentVouchersForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.TrialBalanceForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.UnifiedActionsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.UsersManagementForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.SaleReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.PurchaseReturnsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.BackupForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AlertsForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.ProfitReportForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.AnalyticsDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Forms.MainDashboardForm.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.Properties.Resources.resources
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.csproj.GenerateResource.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.csproj.CoreCompileInputs.cache
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.csproj.Up2Date
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.exe
+C:\Users\Esmail Sharif\source\repos\0000\1\1222222\123435\InventaPro\obj\Debug\InventaPro.pdb
